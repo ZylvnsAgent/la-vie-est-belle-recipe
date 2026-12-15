@@ -1,6 +1,7 @@
 """Kitchen Perfumery: an inspired-by La Vie Est Belle recipe.
 
 Writes the entry text to /output/entry.txt. Deterministic, no network.
+Built only from the fragrance's public notes; an original inspired-by blend.
 """
 
 import os
